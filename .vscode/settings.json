@@ -1,0 +1,7 @@
+{
+  "cmake.useCMakePresets": "auto",
+  "cmake.configureOnOpen": true,
+  "cmake.configureOnEdit": true,
+  "cmake.buildDirectory": "${workspaceFolder}/FirstTests/build/${buildType}",
+  "cmake.sourceDirectory": "${workspaceFolder}/FirstTests"
+}

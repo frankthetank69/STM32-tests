@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release",
+  "command": "\"C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.2 rel1\\bin\\arm-none-eabi-gcc.exe\" -DRTE_DEVICE_STARTUP_STM32F4XX -IC:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -Os -o CMakeFiles\\FirstTests.dir\\Src\\syscall.c.obj -c C:\\Users\\Justin\\Documents\\GitHub\\STM32-tests\\FirstTests\\Src\\syscall.c",
+  "file": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Src/syscall.c",
+  "output": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release/CMakeFiles/FirstTests.dir/Src/syscall.c.obj"
+},
+{
+  "directory": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release",
+  "command": "\"C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.2 rel1\\bin\\arm-none-eabi-gcc.exe\" -DRTE_DEVICE_STARTUP_STM32F4XX -IC:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -Os -o CMakeFiles\\FirstTests.dir\\Src\\sysmem.c.obj -c C:\\Users\\Justin\\Documents\\GitHub\\STM32-tests\\FirstTests\\Src\\sysmem.c",
+  "file": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Src/sysmem.c",
+  "output": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release/CMakeFiles/FirstTests.dir/Src/sysmem.c.obj"
+},
+{
+  "directory": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release",
+  "command": "\"C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.2 rel1\\bin\\arm-none-eabi-gcc.exe\" -DRTE_DEVICE_STARTUP_STM32F4XX -IC:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -Os -o CMakeFiles\\FirstTests.dir\\Src\\main.c.obj -c C:\\Users\\Justin\\Documents\\GitHub\\STM32-tests\\FirstTests\\Src\\main.c",
+  "file": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Src/main.c",
+  "output": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release/CMakeFiles/FirstTests.dir/Src/main.c.obj"
+},
+{
+  "directory": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release",
+  "command": "\"C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\14.2 rel1\\bin\\arm-none-eabi-gcc.exe\" -DRTE_DEVICE_STARTUP_STM32F4XX -IC:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Inc -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -Os -x assembler-with-cpp -MMD -MP -o CMakeFiles\\FirstTests.dir\\Src\\startup_stm32f401xx.S.obj -c C:\\Users\\Justin\\Documents\\GitHub\\STM32-tests\\FirstTests\\Src\\startup_stm32f401xx.S",
+  "file": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/Src/startup_stm32f401xx.S",
+  "output": "C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release/CMakeFiles/FirstTests.dir/Src/startup_stm32f401xx.S.obj"
+}
+]

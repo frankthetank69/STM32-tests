@@ -1,0 +1,6 @@
+# ninja log v7
+40	97	8079811403060628	CMakeFiles/FirstTests.dir/Src/startup_stm32f401xx.S.obj	2d1d643105366a32
+35	162	8079811403010637	CMakeFiles/FirstTests.dir/Src/main.c.obj	a2aca11308797f91
+30	213	8079811402960626	CMakeFiles/FirstTests.dir/Src/sysmem.c.obj	dc2b4e55ce71d038
+25	444	8079811402900574	CMakeFiles/FirstTests.dir/Src/syscall.c.obj	716d304a7c8b0cac
+444	637	8079811407092788	FirstTests.elf	884168b7e62f6e2b

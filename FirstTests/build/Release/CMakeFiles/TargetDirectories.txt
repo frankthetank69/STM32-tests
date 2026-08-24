@@ -1,0 +1,3 @@
+C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release/CMakeFiles/FirstTests.dir
+C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release/CMakeFiles/edit_cache.dir
+C:/Users/Justin/Documents/GitHub/STM32-tests/FirstTests/build/Release/CMakeFiles/rebuild_cache.dir
